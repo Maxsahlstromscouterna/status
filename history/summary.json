@@ -59,19 +59,17 @@
     "icon": "https://icons.duckduckgo.com/ip3/vallentunasck.scout.se.ico",
     "slug": "karwebbar-scout-se",
     "status": "up",
-    "uptime": "0.51%",
-    "uptimeDay": "0.51%",
-    "uptimeWeek": "0.51%",
-    "uptimeMonth": "0.51%",
-    "uptimeYear": "0.51%",
+    "uptime": "100.00%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "100.00%",
+    "uptimeMonth": "100.00%",
+    "uptimeYear": "100.00%",
     "time": 257,
     "timeDay": 257,
     "timeWeek": 257,
     "timeMonth": 257,
     "timeYear": 257,
-    "dailyMinutesDown": {
-      "2026-12-14": 72
-    }
+    "dailyMinutesDown": {}
   },
   {
     "name": "Kårwebbar (egen domän)",
