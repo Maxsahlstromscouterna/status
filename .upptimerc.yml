@@ -85,16 +85,18 @@ status-website:
     Kontakta [support@scouterna.se](mailto:support@scouterna.se) om du upplever problem som inte syns här.
   navbar:
     - title: Status
-      href: /
+      href: /status
     - title: Scouterna.se
       href: https://www.scouterna.se
+    - title: Supportportalen
+      href: https://support.scouterna.se
 
 # Svenska texter på statussidan.
 # Okända nycklar ignoreras, så det är ofarligt om någon inte används.
 i18n:
-  activeIncidents: Pågående störningar
-  allSystemsOperational: Alla tjänster fungerar
-  incidentReport: "Störning #$NUMBER →"
+  activeIncidents: Pågående driftsstörningar
+  allSystemsOperational: Alla tjänster fungerar som dom ska
+  incidentReport: "Driftstörning #$NUMBER →"
   activeIncidentSummary: Startade $DATE, $POSTS uppdateringar
   anInvestigationIsOngoing: Vi undersöker problemet.
   degradedPerformance: Långsam
