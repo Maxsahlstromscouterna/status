@@ -37,6 +37,8 @@ sites:
     slug: karwebbar-scout-se
     # Exempelkår som representerar alla kårwebbar på scout.se
     url: https://vallentunasck.scout.se
+    headers:
+      - "X-Statuscheck: $CF_STATUS_TOKEN"
 
   - name: Kårwebbar (egen domän)
     slug: karwebbar-egen-doman
