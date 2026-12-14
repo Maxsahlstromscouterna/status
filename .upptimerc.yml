@@ -1,31 +1,103 @@
-# Change these first
-owner: upptime # Your GitHub organization or username, where this repository lives
-repo: upptime # The name of this repository
+# Upptime-konfiguration för Scouternas statussida
+# Dokumentation: https://upptime.js.org/docs/configuration
+#
 
+owner: maxsahlstromscouterna # TEST: byt till Scouterna vid flytt till organisationen
+repo: status # namnet på repot du skapade från mallen
+user-agent: maxsahlstromscouterna
+
+# Tjänster som ska övervakas.
+# Bara adresser som går att nå från internet utan inloggning fungerar.
+# Ta inte med interna eller admin-adresser: repot är publikt.
+#
+# slug = namnet på tjänstens fil/adress i Upptime. Sätts uttryckligen
+# så att å/ä/ö i namnen inte ger konstiga adresser.
+# maxResponseTime = millisekunder innan tjänsten visas som "långsam".
 sites:
-  - name: Google
-    url: https://www.google.com
-  - name: Wikipedia
-    url: https://en.wikipedia.org
-  - name: Hacker News
-    url: https://news.ycombinator.com
-  - name: Secret Site
-    url: $SECRET_SITE
+  # --- Medlemmar och inloggning ---
+  - name: Scoutnet
+    slug: scoutnet
+    url: https://scoutnet.se
+    maxResponseTime: 5000
+
+  - name: ScoutID
+    slug: scoutid
+    # Keycloaks publika OpenID-konfiguration: svarar utan inloggning
+    # och bara om själva inloggningstjänsten är igång.
+    url: https://id.scouterna.se/realms/scoutid/.well-known/openid-configuration
+    __dangerous__body_down_if_text_missing: "issuer"
+    maxResponseTime: 5000
+
+  # --- Webbplatser ---
+  - name: Scouterna.se
+    slug: scouterna-se
+    url: https://scouterna.se
+
+  - name: Kårwebbar (scout.se)
+    slug: karwebbar-scout-se
+    # Exempelkår som representerar alla kårwebbar på scout.se
+    url: https://vallentunasck.scout.se
+
+  - name: Kårwebbar (egen domän)
+    slug: karwebbar-egen-doman
+    # Exempelkår som representerar kårwebbar med egen domän
+    url: https://ornsberg.org
+
+  - name: Scoutstuga.se
+    slug: scoutstuga-se
+    url: https://scoutstuga.se
+
+  # --- Program och utbildning ---
+  - name: Programbanken
+    slug: programbanken
+    url: https://programbanken.scouterna.se
+
+  - name: Aktivitetsbanken
+    slug: aktivitetsbanken
+    url: https://aktivitetsbanken.se
+
+  - name: Webbkursplattformen
+    slug: webbkurs
+    url: https://webbkurs.scouterna.se
+
+  # Ny tjänst? Kopiera ett block ovan och ändra name, slug och url.
+  # Vill du kontrollera att sidan visar rätt innehåll (inte en felsida),
+  # lägg till:  __dangerous__body_down_if_text_missing: "TEXT SOM ALLTID FINNS PÅ SIDAN"
 
 status-website:
-  # Add your custom domain name, or remove the `cname` line if you don't have a domain
-  # Uncomment the `baseUrl` line if you don't have a custom domain and add your repo name there
-  cname: demo.upptime.js.org
-  # baseUrl: /your-repo-name
-  logoUrl: https://raw.githubusercontent.com/upptime/upptime.js.org/master/static/img/icon.svg
-  name: Upptime
-  introTitle: "**Upptime** is the open-source uptime monitor and status page, powered entirely by GitHub."
-  introMessage: This is a sample status page which uses **real-time** data from our [GitHub repository](https://github.com/upptime/upptime). No server required — just GitHub Actions, Issues, and Pages. [**Get your own for free**](https://github.com/upptime/upptime)
+  # Steg 1: börja med GitHub-adressen (https://maxsahlstromscouterna.github.io/status)
+  baseUrl: /status
+  # Steg 2: när DNS är klart – ta bort baseUrl ovan och aktivera cname:
+  # cname: status.scouterna.se
+
+  # Ordmärket "Scouterna" står redan i menyraden, därför bara "Driftstatus" här.
+  name: Driftstatus
+  # ordmarke.svg = ordmärket i scoutblått (menyraden)
+  # lilja.svg    = liljan i scoutblått (favicon i webbläsarfliken)
+  logoUrl: https://raw.githubusercontent.com/maxsahlstromscouterna/status/master/assets/ordmarke.svg
+  faviconSvg: https://raw.githubusercontent.com/maxsahlstromscouterna/status/master/assets/lilja.svg
+  introTitle: "**Driftstatus** för Scouternas digitala tjänster"
+  introMessage: >-
+    Här ser du om Scouternas digitala tjänster fungerar som de ska.
+    Sidan kontrollerar tjänsterna automatiskt ungefär var femte minut.
+    Kontakta [support@scouterna.se](mailto:support@scouterna.se) om du upplever problem som inte syns här.
   navbar:
     - title: Status
       href: /
-    - title: GitHub
-      href: https://github.com/$OWNER/$REPO
+    - title: Scouterna.se
+      href: https://www.scouterna.se
 
-# Upptime also supports notifications, assigning issues, and more
-# See https://upptime.js.org/docs/configuration
+# Svenska texter på statussidan.
+# Okända nycklar ignoreras, så det är ofarligt om någon inte används.
+i18n:
+  activeIncidents: Pågående störningar
+  allSystemsOperational: Alla tjänster fungerar
+  incidentReport: "Störning #$NUMBER →"
+  activeIncidentSummary: Startade $DATE, $POSTS uppdateringar
+  anInvestigationIsOngoing: Vi undersöker problemet.
+  degradedPerformance: Långsam
+  majorOutage: Ur funktion
+  partialOutage: Delvis störning
+  up: Fungerar
+  down: Ur funktion
+  degraded: Långsam
