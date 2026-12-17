@@ -94,14 +94,14 @@ status-website:
 # Svenska texter på statussidan.
 # Okända nycklar ignoreras, så det är ofarligt om någon inte används.
 i18n:
-  activeIncidents: Pågående driftsstörningar
+  activeIncidents: Pågående driftstörningar
   allSystemsOperational: Alla tjänster fungerar som dom ska
   incidentReport: "Driftstörning #$NUMBER →"
   activeIncidentSummary: Startade $DATE, $POSTS uppdateringar
   anInvestigationIsOngoing: Vi undersöker problemet.
   degradedPerformance: Långsam
   majorOutage: Ur funktion
-  partialOutage: Delvis störning
+  partialOutage: Delvis ur funktion
   up: Fungerar
-  down: Ur funktion
+  down: Fungerar inte
   degraded: Långsam
