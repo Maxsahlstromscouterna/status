@@ -65,7 +65,7 @@ sites:
   # Tillfälligt test av larmen, tas bort direkt efteråt
   - name: TEST av larm
     slug: test-av-larm
-    url: https://scoutstuga.se/api/test-av-larm
+    url: https://scoutstuga.se/healthz
 
   # Ny tjänst? Kopiera ett block ovan och ändra name, slug och url.
   # Vill du kontrollera att sidan visar rätt innehåll (inte en felsida),
