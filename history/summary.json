@@ -167,18 +167,16 @@
     "icon": "https://icons.duckduckgo.com/ip3/scoutstuga.se.ico",
     "slug": "test-av-larm",
     "status": "up",
-    "uptime": "15.13%",
-    "uptimeDay": "15.13%",
-    "uptimeWeek": "15.13%",
-    "uptimeMonth": "15.13%",
-    "uptimeYear": "15.13%",
+    "uptime": "100.00%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "100.00%",
+    "uptimeMonth": "100.00%",
+    "uptimeYear": "100.00%",
     "time": 417,
     "timeDay": 417,
     "timeWeek": 417,
     "timeMonth": 417,
     "timeYear": 417,
-    "dailyMinutesDown": {
-      "2026-12-30": 2
-    }
+    "dailyMinutesDown": {}
   }
 ]
