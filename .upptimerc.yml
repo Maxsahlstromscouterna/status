@@ -62,6 +62,11 @@ sites:
     slug: webbkurs
     url: https://webbkurs.scouterna.se
 
+  # Tillfälligt test av larmen, tas bort direkt efteråt
+  - name: TEST av larm
+    slug: test-av-larm
+    url: https://scoutstuga.se/api/test-av-larm
+
   # Ny tjänst? Kopiera ett block ovan och ändra name, slug och url.
   # Vill du kontrollera att sidan visar rätt innehåll (inte en felsida),
   # lägg till:  __dangerous__body_down_if_text_missing: "TEXT SOM ALLTID FINNS PÅ SIDAN"
